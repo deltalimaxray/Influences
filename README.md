@@ -12,3 +12,5 @@ including foldable material, and transistor logix!
 <a href="https://imginn.com/keishiroueki/"> https://imginn.com/keishiroueki </a>
 
 <img src="https://github.com/deltalimaxray/Influences/blob/main/tessellation%202.png?raw=true">
+
+<img src="https://github.com/deltalimaxray/Influences/blob/main/how%20glass%20like%20metal.gif?raw=true">
