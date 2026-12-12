@@ -17,4 +17,5 @@ including foldable material, and transistor logix!
 "an interrupted circuit!" (where useable, ..?!) x64
 
 how about a material, that has properties of glass (only transparency) but is a metal ..!? x86
+
 <img src="https://github.com/deltalimaxray/Influences/blob/main/how%20glass%20like%20metal.gif?raw=true">
