@@ -13,4 +13,6 @@ including foldable material, and transistor logix!
 
 <img src="https://github.com/deltalimaxray/Influences/blob/main/tessellation%202.png?raw=true">
 
+how about a material, that has properties of glass (only transparency) but is a metal ..!?
+
 <img src="https://github.com/deltalimaxray/Influences/blob/main/how%20glass%20like%20metal.gif?raw=true">
