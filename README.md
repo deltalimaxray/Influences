@@ -1,5 +1,6 @@
 # Influences
-Ideas for later exploit, and business opportunities - including foldable material, and transistor logix! 
+Ideas for later exploit, and business opportunities - 
+including foldable material, and transistor logix! 
 
 <a href="https://keishiroueki.net/"> https://keishiroueki.net/ </a>
 
